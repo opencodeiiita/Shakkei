@@ -89,3 +89,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Raghul Jaganathan](https://github.com/raghul-2403)
 - [Sameer](https://github.com/s4meer-dev)
 - [Shivangi Gupta](https://github.com/Shivangi1224)
+- [Riddhi](https://github.com/riddhilahoti-12)

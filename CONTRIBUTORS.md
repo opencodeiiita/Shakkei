@@ -90,3 +90,4 @@ Thanks to everyone contributing to **Shakkei** during GeekHaven OpenCode.
 - [Sameer](https://github.com/s4meer-dev)
 - [Shivangi Gupta](https://github.com/Shivangi1224)
 - [Riddhi](https://github.com/riddhilahoti-12)
+- [Subham Kundu](https://github.com/SK-boolean)
